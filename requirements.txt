@@ -1,0 +1,12 @@
+streamlit
+pandas
+numpy
+requests
+instaloader
+pytrends
+scikit-learn
+xgboost
+nltk
+vaderSentiment
+matplotlib
+plotly
